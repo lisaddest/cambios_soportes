@@ -24,17 +24,6 @@ $this->title = 'Nueva Actividad Semanal';
                     'min' => 0,
                 ]) ?>
             </div>
-            <div class="mb-3">
-                <?= $form->field($model, 'pendientes')->input('number', [
-                    'class' => 'form-control',
-                    'min' => 0,
-                ]) ?>
-            </div>
-            <div class="mb-3">
-                <?= $form->field($model, 'criticos')->input('number', [
-                    'class' => 'form-control',
-                    'min' => 0,
-                ]) ?>
             </div>
             <div class="mb-3">
                 <?= $form->field($model, 'comentario')->textarea([

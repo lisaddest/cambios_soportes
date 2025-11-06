@@ -95,7 +95,7 @@
                                         <span class="badge bg-light text-dark">#<?= $ticket->id; ?></span>
                                     </div>
                                     <p class="text-muted mb-3">
-                                        <?= htmlspecialchars(mb_substr($ticket->descripcion, 0, 150)) . (mb_strlen($ticket->descripcion) > 150 ? '…' : ''); ?>
+                                        <?= htmlspecialchars(mb_substr($ticket->reporte, 0, 150)) . (mb_strlen($ticket->reporte) > 150 ? '…' : ''); ?>
                                     </p>
                                     <div class="row text-sm">
                                         <div class="col-md-6">

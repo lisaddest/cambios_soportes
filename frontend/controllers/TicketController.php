@@ -155,7 +155,7 @@ class TicketController extends Controller
             ->indexBy('id')
             ->column();
 
-        $prioridades = Solicitudes::listaPrioridades();
+        $prioridades = [1 => 'Baja', 2 => 'Media', 3 => 'Alta', 4 => 'Urgente'];
 
         if ($ticket->load(Yii::$app->request->post())) {
             $ticket->evidencia = UploadedFile::getInstances($ticket, 'evidencia');

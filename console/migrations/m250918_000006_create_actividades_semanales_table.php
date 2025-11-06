@@ -10,8 +10,9 @@ class m250918_000006_create_actividades_semanales_table extends Migration
             'id' => $this->primaryKey(),
             'area_id' => $this->integer()->notNull(),
             'descripcion' => $this->text()->notNull(),
-            'semana' => $this->integer()->notNull(),
-            'anio' => $this->integer()->notNull(),
+            'fecha' => $this->dateTime()->defaultExpression('CURRENT_TIMESTAMP'),
+            'created_at' => $this->timestamp()->defaultExpression('CURRENT_TIMESTAMP'),
+            'updated_at' => $this->timestamp()->defaultExpression('CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP'),
         ]);
 
         $this->addForeignKey(

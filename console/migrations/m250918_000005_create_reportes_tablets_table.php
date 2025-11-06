@@ -12,6 +12,8 @@ class m250918_000005_create_reportes_tablets_table extends Migration
             'numero_serie' => $this->string(100)->notNull(),
             'descripcion' => $this->text()->null(),
             'fecha' => $this->dateTime()->defaultExpression('CURRENT_TIMESTAMP'),
+            'created_at' => $this->timestamp()->defaultExpression('CURRENT_TIMESTAMP'),
+            'updated_at' => $this->timestamp()->defaultExpression('CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP'),
         ]);
 
         $this->addForeignKey(

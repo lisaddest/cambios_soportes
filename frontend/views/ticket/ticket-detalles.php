@@ -7,7 +7,7 @@ use yii\widgets\ActiveForm;
 /** @var frontend\models\Solicitudes $model */
 /** @var frontend\models\SolicitudesEvidencias $modelEvidencia */
 
-$this->title = 'Detalles del Ticket #' . $model->id;
+$this->title = 'Detalles del Ticket #' . $ticket->id;
 ?>
 
 <div class="container mt-4">
@@ -16,7 +16,7 @@ $this->title = 'Detalles del Ticket #' . $model->id;
     <div class="card shadow-sm mb-4">
         <div class="card-body">
             <?= DetailView::widget([
-                'model' => $model,
+                'model' => $ticket,
                 'attributes' => [
                     'id',
                     'contacto_nombre',
@@ -52,11 +52,11 @@ $this->title = 'Detalles del Ticket #' . $model->id;
         </div>
     </div>
 
-    <?php if (!empty($model->evidencias)): ?>
+    <?php if (!empty($evidencias)): ?>
         <div class="mb-4">
             <h4><i class="fas fa-images me-2"></i> Evidencias</h4>
             <div class="row">
-                <?php foreach ($model->evidencias as $evidencia): ?>
+                <?php foreach ($evidencias as $evidencia): ?>
                     <div class="col-md-3 mb-3">
                         <a href="<?= Yii::getAlias('@web/uploads/' . $evidencia->img) ?>" target="_blank">
                             <img src="<?= Yii::getAlias('@web/uploads/' . $evidencia->img) ?>" class="img-fluid rounded shadow-sm" alt="Evidencia">
